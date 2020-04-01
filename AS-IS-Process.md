@@ -30,3 +30,5 @@ The payment is received from the customer which is either cash or cheque. In cas
 ## Shipping department:
 
 The shipping department employee decides the shipping partner after checking the order details and business rules, and prints the shipping label. The shipping company is informed, and pickup is arranged. Once the package is picked up for delivery, sales department is informed. Once delivery confirmation is received from the shipping company, a message is sent to the sales department.
+
+As is evident from above, the sales order moves from one department to the other, needs approvals and there are many decisions to be taken in the process at different points. 
