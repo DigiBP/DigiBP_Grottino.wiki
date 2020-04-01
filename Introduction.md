@@ -1,8 +1,6 @@
-# Introduction
-
 As part of the project work in Digitalisation of Business Processes module, we are working on the digitalisation of order-management process, as it has a direct impact on customer satisfaction. The aim is to fulfil the orders in less time and maintain better communication with customers. The automation of tasks would result in more seamless and error-free communication between departments, leading to reduction in operational costs.
 
-# Why Automation
+## Why Automation
 
 •	Automating repetitive tasks would make them faster, which results in increase in productivity and less labour costs. It frees up manhours for more productive work.
 
