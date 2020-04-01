@@ -6,6 +6,6 @@ Welcome to the DigiBP_Grottino wiki!
 
 [3. AS-IS-Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-AS-IS-Process)
 
-[3. TO-BE-Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-TO-BE-Process)
+[4. TO-BE-Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/4.-TO-BE-Process)
 
 
