@@ -4,4 +4,8 @@ Welcome to the DigiBP_Grottino wiki!
 
 [2. Company Profile](https://github.com/DigiBP/DigiBP_Grottino/wiki/2.-Company-Profile)
 
+[3. AS-IS-Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-AS-IS-Process)
+
+[3. TO-BE-Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-TO-BE-Process)
+
 
