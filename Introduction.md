@@ -1,4 +1,3 @@
-Welcome to the DigiBP_Grottino wiki!
 
 <B>Introduction</B>
 
