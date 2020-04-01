@@ -1,18 +1,18 @@
 Digitalisation would help integrate the order-management process with systems and applications. It would lead to less or no human participation. More transactions can be handled in less time, with less chances of error, leading to more productivity. In the To-Be process, there are three main things:
 
-* User Interface – A bot is being used as user interface to receive orders from the customers.
+* **User Interface** – A bot is being used as user interface to receive orders from the customers.
 
-* Business Logic – Decision tables would be used to set up business rules and separate business logic from the process. 
+* **Business Logic** – Decision tables would be used to set up business rules and separate business logic from the process. 
 
-* Data Access – Order date and customer data would be stored in Google sheets which would be accessed during process execution.
+* **Data Access** – Order date and customer data would be stored in Google sheets which would be accessed during process execution.
 
 The customer places an order using website or order bot.
 
 The customer is prompted to enter any incomplete information by the order bot.
 
-Assumption 1: The order form received has no missing information.
+_Assumption 1: The order form received has no missing information._
 
-Assumption 2: The order form also has payment and shipping preferences and details.
+_Assumption 2: The order form also has payment and shipping preferences and details._
 
 The stock availability is checked against available stock. 
 
