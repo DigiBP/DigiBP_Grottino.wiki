@@ -8,4 +8,4 @@ Welcome to the DigiBP_Grottino wiki!
 
 [4. TO-BE Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/4.-TO-BE-Process)
 
-
+[5. DMN Table](https://github.com/DigiBP/DigiBP_Grottino/wiki/5.-DMN-Table)
