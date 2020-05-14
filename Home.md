@@ -10,9 +10,9 @@ Welcome to the DigiBP_Grottino wiki!
 
 [5. DMN Tables](https://github.com/DigiBP/DigiBP_Grottino/wiki/5.-DMN-Table)
 
-[6. Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Service Integration)
+[6. Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Service-Integration)
 
-[7. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.-Digital Data)
+[7. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.-Digital-Data)
 
 [8. AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.-AI)
 
