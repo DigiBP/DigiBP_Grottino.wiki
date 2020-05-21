@@ -16,6 +16,6 @@ Welcome to the DigiBP_Grottino wiki!
 
 [8. AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.-AI)
 
-[9. Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Service-Integration)
+[9. Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Service-Integration)
 
 [   Conclusion](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Conclusion)
