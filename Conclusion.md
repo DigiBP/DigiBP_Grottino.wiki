@@ -1,1 +1,1 @@
-conclusion
+This project has successfully automated the Order-Management Process and Shipping Process at Dunder Mifflin Inc. Paper Company. A website has been created for the company. A conversational interface is provided on the company website for placing orders. 
