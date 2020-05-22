@@ -1,6 +1,6 @@
 Welcome to the DigiBP_Grottino wiki!
 
-![Grottino_Home](https://github.com/DigiBP/DigiBP_Grottino/blob/master/src/main/images/Grottino_Home.PNG)
+![WebsiteOverview](https://github.com/DigiBP/DigiBP_Grottino/blob/master/src/main/images/WebsiteOverview.png)
 
 [1. Introduction](https://github.com/DigiBP/DigiBP_Grottino/wiki/1.-Introduction)
 
