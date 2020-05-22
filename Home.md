@@ -12,8 +12,8 @@ Welcome to the DigiBP_Grottino wiki!
 
 [6. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Digital-Data)
 
-[7.1 AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-AI)
+[7 AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-AI)
 
-[8.1 Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration)
+[8 Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration)
 
 [9. Conclusion](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Conclusion)
