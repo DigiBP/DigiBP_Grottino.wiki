@@ -10,12 +10,10 @@ Welcome to the DigiBP_Grottino wiki!
 
 [5. DMN Tables](https://github.com/DigiBP/DigiBP_Grottino/wiki/5.-DMN-Table)
 
-[6. Tools used for Automation](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Tools-used-for-Automation)
+[6. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Digital-Data)
 
-[7. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.-Digital-Data)
+[7.1 AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-AI)
 
-[8. AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.-AI)
+[8.1 Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration)
 
-[9. Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Service-Integration)
-
-[   Conclusion](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Conclusion)
+[9. Conclusion](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Conclusion)
