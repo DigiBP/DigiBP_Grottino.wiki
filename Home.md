@@ -3,8 +3,13 @@ Welcome to the DigiBP_Grottino wiki!
 ![WebsiteOverview](https://github.com/DigiBP/DigiBP_Grottino/blob/master/src/main/images/WebsiteOverview.png)
 
 [1. Introduction](https://github.com/DigiBP/DigiBP_Grottino/wiki/1.-Introduction)
+* Background of the Project
+* Why Automation
+* Introduction to the project team
 
 [2. Company Profile](https://github.com/DigiBP/DigiBP_Grottino/wiki/2.-Company-Profile)
+* Company introduction and the business
+* Need for digitalisation of processes
 
 [3. AS-IS Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-AS-IS-Process)
 
@@ -18,7 +23,7 @@ Welcome to the DigiBP_Grottino wiki!
 
 [7.2-Dialogflow-(AI)-Example](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.2-Dialogflow-(AI)-Example)
 
-[8.1-Service-Integration-(Dialogflow](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration-(Dialogflow))
+[8.1-Service-Integration-(Dialogflow)](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration-(Dialogflow))
 
 [8.2-Service-Integration-(Camunda)](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda))
 
