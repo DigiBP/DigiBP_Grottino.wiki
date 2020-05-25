@@ -12,12 +12,22 @@ Welcome to the DigiBP_Grottino wiki!
 * Need for digitalisation of processes
 
 [3. AS-IS Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-AS-IS-Process)
+* Current Order Management Process Model
+* Department-wise tasks are shown in the model.
 
 [4. TO-BE Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/4.-TO-BE-Process)
+* Model of Digitalised Ordering Process with DialogFlow
+* Model of Digitalised Order Processing - Shipping Process
+* Models of Processes not yet digitalised - Send Reminder Process & Reorder Inventory Process
 
 [5. DMN Tables](https://github.com/DigiBP/DigiBP_Grottino/wiki/5.-DMN-Table)
 
+Decision Tables implement business rules. Two DMN tables are used for automated decision making to-
+* Decide on Discount
+* Decide on Shipping Partner
+
 [6. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Digital-Data)
+
 
 [7.1-Dialogflow-(AI)-Intents](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-Dialogflow-(AI)-Intents)
 
