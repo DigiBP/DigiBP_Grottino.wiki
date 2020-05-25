@@ -14,8 +14,12 @@ Welcome to the DigiBP_Grottino wiki!
 
 [6. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Digital-Data)
 
-[7 AI](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-AI)
+[7.1-Dialogflow-(AI)-Intents](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-Dialogflow-(AI)-Intents)
 
-[8 Service Integration](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration)
+[7.2-Dialogflow-(AI)-Example](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.2-Dialogflow-(AI)-Example)
+
+[8.1-Service-Integration-(Dialogflow](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.1-Service-Integration-(Dialogflow))
+
+[8.2-Service-Integration-(Camunda)](https://github.com/DigiBP/DigiBP_Grottino/wiki/8.2-Service-Integration-(Camunda))
 
 [9. Conclusion](https://github.com/DigiBP/DigiBP_Grottino/wiki/9.-Conclusion)
