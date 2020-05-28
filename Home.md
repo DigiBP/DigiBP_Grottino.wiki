@@ -15,6 +15,7 @@ Welcome to the DigiBP_Grottino wiki!
 [3. AS-IS Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/3.-AS-IS-Process)
 * Current Order Management Process Model
 * Department-wise tasks are shown in the model.
+* Challenges identified in the current process.
 
 [4. TO-BE Process](https://github.com/DigiBP/DigiBP_Grottino/wiki/4.-TO-BE-Process)
 * Model of Digitalised Ordering Process with DialogFlow
