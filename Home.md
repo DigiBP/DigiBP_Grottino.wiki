@@ -29,7 +29,7 @@ Decision Tables implement business rules. Two DMN tables are used for automated 
 * Decide on Shipping Partner
 
 [6. Digital Data](https://github.com/DigiBP/DigiBP_Grottino/wiki/6.-Digital-Data)
-* The data is saved in a PostgreSQL Database which contains 5 tables.
+* The data is saved in a PostgreSQL Database which contains 6 tables.
 
 [7.1-Dialogflow-(AI)-Intents](https://github.com/DigiBP/DigiBP_Grottino/wiki/7.1-Dialogflow-(AI)-Intents)
 * Steps for creating and training the chatbot are explained.
