@@ -6,7 +6,7 @@ Welcome to the DigiBP_Grottino wiki!
 * Background of the Project
 * Why Automation
 * Tools used for Automation
-* Introduction to the project team
+* Project team
 
 [2. Company Profile](https://github.com/DigiBP/DigiBP_Grottino/wiki/2.-Company-Profile)
 * Company introduction and the business
